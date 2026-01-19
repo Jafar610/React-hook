@@ -7,7 +7,9 @@ import ObjState from './components/ObjState'
 import UseEffect from './components/UseEffect'
 import Component1 from './components/Component1'
 
-export const MyContext = createContext();
+export const MyContext = createContext()
+
+
 
 function App() {
   return (
@@ -16,8 +18,8 @@ function App() {
       {/* <ObjState /> */}
       {/* <UseEffect /> */}
       <div>
-        <MyContext.Provider value='Hello Jafar Welcome to React Hooks'>
-            <Component1/>
+        <MyContext.Provider  value= {'Hello Jafar welcome'}>
+          <Component1 />
         </MyContext.Provider>
       </div>
     </>

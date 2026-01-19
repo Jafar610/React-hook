@@ -1,12 +1,12 @@
-import React, { useContext } from 'react'
+import React from 'react'
 import { MyContext } from '../App'
 
 function UseContext() {
-    const greating = useContext(MyContext)
+
   return (
     <div>
-        <h1>Greating useContext hooks</h1>
-        <h2>{greating}</h2>
+      <h1>Greating Bro</h1>
+      <h2>{MyContext}</h2>
     </div>
   )
 }

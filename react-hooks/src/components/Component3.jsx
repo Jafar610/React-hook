@@ -1,19 +1,21 @@
-import React from "react";
-import { MyContext } from "../App";
+import React from 'react'
+import { MyContext } from '../App'
 
 function Component3() {
   return (
-    <MyContext.Consumer>
-      {(data) => {
-       return (
-        <div>
-            <h1>Greating </h1>
+    <div>
+      <MyContext.Consumer>
+        {(data)=>{
+          return(
+            <div>
+            <h1>Greating</h1>
             <h2>{data}</h2>
-        </div>
-       )
-      }}
-    </MyContext.Consumer>
-  );
+          </div>
+          )
+        }}
+      </MyContext.Consumer>
+    </div>
+  )
 }
 
-export default Component3;
+export default Component3
